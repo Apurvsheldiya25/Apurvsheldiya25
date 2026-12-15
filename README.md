@@ -102,8 +102,6 @@ const apurv = {
   <img src="https://streak-stats.demolab.com/?user=Apurvsheldiya25&hide_border=true&background=0d1117&ring=ff8a3d&fire=ffd23f&currStreakLabel=3df5ff&sideLabels=f4f1ff&currStreakNum=f4f1ff&sideNums=f4f1ff&dates=8a84b8&stroke=1c1245" alt="Contribution streak"/>
 </p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Apurvsheldiya25&bg_color=0d1117&color=f4f1ff&line=ff8a3d&point=3df5ff&area=true&area_color=7c5cff&hide_border=true&radius=8" width="100%" alt="Contribution activity graph"/>
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/Apurvsheldiya25/Apurvsheldiya25/output/profile-3d-contrib/profile-pixel.svg" width="100%" alt="3D contribution graph"/>
 </p>
